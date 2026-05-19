@@ -1,8 +1,6 @@
 package br.com.microservices.orchestrated.paymentservice.config.core.dto;
 
-import br.com.microservices.orchestrated.orchestratorservice.core.dto.History;
-import br.com.microservices.orchestrated.orchestratorservice.core.enums.ESagaStatus;
-import br.com.microservices.orchestrated.orderservice.core.document.Order;
+import br.com.microservices.orchestrated.paymentservice.config.core.enums.ESagaStatus;
 import lombok.AllArgsConstructor;
 import lombok.Builder;
 import lombok.Data;

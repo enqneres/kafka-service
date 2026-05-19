@@ -1,6 +1,6 @@
 package br.com.microservices.orchestrated.orchestratorservice.core.utils;
 
-import br.com.microservices.orchestrated.orderservice.core.document.Event;
+import br.com.microservices.orchestrated.orchestratorservice.core.dto.Event;
 import com.fasterxml.jackson.databind.ObjectMapper;
 import lombok.AllArgsConstructor;
 import lombok.extern.slf4j.Slf4j;

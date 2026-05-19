@@ -1,6 +1,6 @@
 package br.com.microservices.orchestrated.paymentservice.config.core.consumer;
 
-import br.com.microservices.orchestrated.orderservice.core.utils.JsonUtil;
+import br.com.microservices.orchestrated.paymentservice.config.core.utils.JsonUtil;
 import lombok.AllArgsConstructor;
 import lombok.extern.slf4j.Slf4j;
 import org.springframework.kafka.annotation.KafkaListener;
@@ -13,7 +13,7 @@ public class PaymentConsumer {
 
     private final JsonUtil jsonUtil;
 
-    // product-validation-sucess
+    // product-validation-success
 
     @KafkaListener(
             groupId = "${spring.kafka.consumer.group-id}",

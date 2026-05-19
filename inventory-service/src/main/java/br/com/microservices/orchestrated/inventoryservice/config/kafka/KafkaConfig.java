@@ -35,8 +35,8 @@ public class KafkaConfig {
     @Value("${spring.kafka.topic.orchestrator}")
     private String orchestratorTopic;
 
-    @Value("${spring.kafka.topic.inventory-sucess}")
-    private String inventorySucessTopic;
+    @Value("${spring.kafka.topic.inventory-success}")
+    private String inventorySuccessTopic;
 
     @Value("${spring.kafka.topic.inventory-fail}")
     private String inventoryFailTopic;
@@ -88,8 +88,8 @@ public class KafkaConfig {
     }
 
     @Bean
-    public NewTopic inventorySucessTopic(){
-        return buildTopic(inventorySucessTopic);
+    public NewTopic inventorySuccessTopic(){
+        return buildTopic(inventorySuccessTopic);
     }
 
     @Bean

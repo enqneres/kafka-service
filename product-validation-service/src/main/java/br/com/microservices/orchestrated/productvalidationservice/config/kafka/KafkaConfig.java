@@ -35,8 +35,8 @@ public class KafkaConfig {
     @Value("${spring.kafka.topic.orchestrator}")
     private String orchestratorTopic;
 
-    @Value("${spring.kafka.topic.product-validation-sucess}")
-    private String productValidationSucessTopic;
+    @Value("${spring.kafka.topic.product-validation-success}")
+    private String productValidationSuccessTopic;
 
     @Value("${spring.kafka.topic.product-validation-fail}")
     private String productValidationFailTopic;
@@ -88,8 +88,8 @@ public class KafkaConfig {
     }
 
     @Bean
-    public NewTopic productValidationSucessTopic(){
-        return buildTopic(productValidationSucessTopic);
+    public NewTopic productValidationSuccessTopic(){
+        return buildTopic(productValidationSuccessTopic);
     }
 
     @Bean

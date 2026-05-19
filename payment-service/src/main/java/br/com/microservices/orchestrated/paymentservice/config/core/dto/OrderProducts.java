@@ -1,6 +1,5 @@
 package br.com.microservices.orchestrated.paymentservice.config.core.dto;
 
-import br.com.microservices.orchestrated.productvalidationservice.config.core.dto.Product;
 import lombok.AllArgsConstructor;
 import lombok.Data;
 import lombok.NoArgsConstructor;

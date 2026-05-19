@@ -86,8 +86,8 @@ public class KafkaConfig {
     }
 
     @Bean
-    public NewTopic finishSucessTopic(){
-        return buildTopic(FINISH_SUCESS.getTopic());
+    public NewTopic finishSuccessTopic(){
+        return buildTopic(FINISH_SUCCESS.getTopic());
     }
 
     @Bean
@@ -96,7 +96,7 @@ public class KafkaConfig {
     }
 
     @Bean
-    public NewTopic productValidationSucessTopic(){
+    public NewTopic productValidationSuccessTopic(){
         return buildTopic(PRODUCT_VALIDATION_SUCCESS.getTopic());
     }
 
@@ -106,7 +106,7 @@ public class KafkaConfig {
     }
 
     @Bean
-    public NewTopic paymentSucessTopic(){
+    public NewTopic paymentSuccessTopic(){
         return buildTopic(PAYMENT_SUCCESS.getTopic());
     }
 
@@ -116,7 +116,7 @@ public class KafkaConfig {
     }
 
     @Bean
-    public NewTopic inventorySucessTopic(){
+    public NewTopic inventorySuccessTopic(){
         return buildTopic(INVENTORY_SUCCESS.getTopic());
     }
 

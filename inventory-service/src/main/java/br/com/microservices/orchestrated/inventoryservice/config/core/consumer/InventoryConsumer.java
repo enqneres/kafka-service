@@ -1,6 +1,6 @@
 package br.com.microservices.orchestrated.inventoryservice.config.core.consumer;
 
-import br.com.microservices.orchestrated.orderservice.core.utils.JsonUtil;
+import br.com.microservices.orchestrated.inventoryservice.config.core.utils.JsonUtil;
 import lombok.AllArgsConstructor;
 import lombok.extern.slf4j.Slf4j;
 import org.springframework.kafka.annotation.KafkaListener;
@@ -13,15 +13,15 @@ public class InventoryConsumer {
 
     private final JsonUtil jsonUtil;
 
-    // product-validation-sucess
+    // product-validation-success
 
     @KafkaListener(
             groupId = "${spring.kafka.consumer.group-id}",
-            topics = "${spring.kafka.topic.payment-success}"
+            topics = "${spring.kafka.topic.inventory-success}"
     )
 
     public void consumeSuccessEvent(String payload){
-        log.info("Receiving success event {} from payment-success topic", payload);
+        log.info("Receiving success event {} from inventory-success topic", payload);
         var event = jsonUtil.toEvent(payload);
         log.info(event.toString());
 
@@ -31,11 +31,11 @@ public class InventoryConsumer {
 
     @KafkaListener(
             groupId = "${spring.kafka.consumer.group-id}",
-            topics = "${spring.kafka.topic.payment-fail}"
+            topics = "${spring.kafka.topic.inventory-fail}"
     )
 
     public void consumeFailEvent(String payload){
-        log.info("Receiving rollback event {} from payment-fail topic", payload);
+        log.info("Receiving rollback event {} from inventory-fail topic", payload);
         var event = jsonUtil.toEvent(payload);
         log.info(event.toString());
 

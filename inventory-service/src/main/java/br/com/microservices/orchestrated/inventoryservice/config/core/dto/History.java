@@ -1,6 +1,6 @@
 package br.com.microservices.orchestrated.inventoryservice.config.core.dto;
 
-import br.com.microservices.orchestrated.orchestratorservice.core.enums.ESagaStatus;
+import br.com.microservices.orchestrated.inventoryservice.config.core.enums.ESagaStatus;
 import lombok.AllArgsConstructor;
 import lombok.Builder;
 import lombok.Data;
